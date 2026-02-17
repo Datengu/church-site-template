@@ -1,0 +1,39 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="site-hero">
+    <p class="site-kicker">A welcoming local church in Buckinghamshire</p>
+    <h1 class="display-5 mb-2">Come as you are. Find community. Explore faith.</h1>
+    <p class="site-muted mb-3">
+        Join us Sundays at <strong>10:30am</strong> at <strong>Hedgerley Village Hall</strong>.
+        You’re welcome whether you’ve been to church before or not.
+    </p>
+
+    <div class="d-flex gap-2 flex-wrap">
+        <a class="btn btn-primary" asp-page="/Visit">Plan your visit</a>
+        <a class="btn btn-outline-dark" asp-page="/Events">Upcoming events</a>
+    </div>
+</div>
+
+<div class="row g-3 mt-3">
+    <div class="col-md-6">
+        <div class="site-card h-100">
+            <p class="site-kicker">Service times</p>
+            <h2 class="h4">Sunday Service</h2>
+            <p class="mb-1"><strong>10:30am</strong> — Hedgerley Village Hall</p>
+            <p class="site-muted mb-0">Worship, a short talk, and time to chat afterwards.</p>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="site-card h-100">
+            <p class="site-kicker">New here?</p>
+            <h2 class="h4">What to expect</h2>
+            <p class="site-muted mb-2">Friendly faces, no pressure, and clear guidance if you’re visiting for the first time.</p>
+            <a asp-page="/Visit">Read the visitor guide →</a>
+        </div>
+    </div>
+</div>

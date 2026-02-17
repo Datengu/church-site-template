@@ -1,0 +1,54 @@
+:root {
+    --bg: #fbfaf7;
+    --text: #1b1b1b;
+    --muted: #5a5a5a;
+    --card: #ffffff;
+    --border: #e8e5df;
+    --accent: #1f4d6b;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+.navbar {
+    background: rgba(251,250,247,0.92) !important;
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+.site-hero {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 24px;
+    margin-top: 18px;
+}
+
+.site-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 18px;
+}
+
+.site-kicker {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.site-muted {
+    color: var(--muted);
+}
+
+.btn-primary {
+    background: var(--accent) !important;
+    border-color: var(--accent) !important;
+}
