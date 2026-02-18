@@ -4,36 +4,118 @@
     ViewData["Title"] = "Home";
 }
 
-<div class="site-hero">
-    <p class="site-kicker">A welcoming local church in Buckinghamshire</p>
-    <h1 class="display-5 mb-2">Come as you are. Find community. Explore faith.</h1>
-    <p class="site-muted mb-3">
-        Join us Sundays at <strong>10:30am</strong> at <strong>Hedgerley Village Hall</strong>.
-        You’re welcome whether you’ve been to church before or not.
-    </p>
+<section class="hero">
+    <div class="hero__content">
+        <p class="eyebrow">A welcoming local church in Buckinghamshire</p>
 
-    <div class="d-flex gap-2 flex-wrap">
-        <a class="btn btn-primary" asp-page="/Visit">Plan your visit</a>
-        <a class="btn btn-outline-dark" asp-page="/Events">Upcoming events</a>
-    </div>
-</div>
+        <h1 class="display-title">Come as you are. Find community. Explore faith.</h1>
 
-<div class="row g-3 mt-3">
-    <div class="col-md-6">
-        <div class="site-card h-100">
-            <p class="site-kicker">Service times</p>
-            <h2 class="h4">Sunday Service</h2>
-            <p class="mb-1"><strong>10:30am</strong> — Hedgerley Village Hall</p>
-            <p class="site-muted mb-0">Worship, a short talk, and time to chat afterwards.</p>
+        <p class="lead">
+            Join us on Sundays at Hedgerley Village Hall.
+            You’re welcome whether you’ve been to church before or not.
+        </p>
+
+        <div class="hero-actions">
+            <a class="btn btn-primary" asp-page="/Visit">Plan your visit</a>
+            <a class="btn btn-outline" asp-page="/Events">Upcoming events</a>
+        </div>
+
+        <div class="hero__meta">
+            <div class="hero__metaItem">
+                <div class="hero__metaKicker">New here?</div>
+                <div class="hero__metaTitle"><strong>What to expect</strong></div>
+                <a class="hero__metaLink" asp-page="/Visit">Visitor guide →</a>
+            </div>
         </div>
     </div>
 
-    <div class="col-md-6">
-        <div class="site-card h-100">
-            <p class="site-kicker">New here?</p>
-            <h2 class="h4">What to expect</h2>
-            <p class="site-muted mb-2">Friendly faces, no pressure, and clear guidance if you’re visiting for the first time.</p>
-            <a asp-page="/Visit">Read the visitor guide →</a>
+    <div class="hero__media" aria-label="Hedgerley church hero image">
+        <img class="hero__image"
+             src="~/images/hero.jpg"
+             alt="Exterior of a traditional church building"/>
+    </div>
+</section>
+
+<section class="photo-strip" aria-label="Photo strip placeholders">
+    <div class="photo-strip__item">
+        <img class="photo-strip__image"
+             src="~/images/photo-1.jpg"
+             alt="Easter celebration inside a church hall" />
+    </div>
+    <div class="photo-strip__item">
+        <img class="photo-strip__image"
+             src="~/images/photo-2.jpg"
+             alt="Church members talking outdoors after a service" />
+    </div>
+    <div class="photo-strip__item">
+        <img class="photo-strip__image"
+             src="~/images/photo-3.jpg"
+             alt="Congregation gathered for a church service" />
+    </div>
+</section>
+
+<div class="row g-3 mt-3">
+    <div class="col-lg-4">
+        <div class="site-card">
+            <p class="site-kicker">Next service</p>
+            <h2 class="h4 mb-1">Sunday Service</h2>
+            <p class="mb-1"><strong>10:30am</strong></p>
+            <p class="site-muted mb-0">Hedgerley Village Hall</p>
+        </div>
+    </div>
+
+    <div class="col-lg-8">
+        <div class="site-card">
+            <div class="section-title">
+                <h2 class="h4 mb-0">Notices</h2>
+                <a asp-page="/About">Learn about us →</a>
+            </div>
+
+            <div class="mt-3">
+                <div class="mb-3">
+                    <strong>Volunteers needed:</strong>
+                    <span class="site-muted">Help with welcome team and refreshments.</span>
+                </div>
+                <div class="mb-3">
+                    <strong>Prayer requests:</strong>
+                    <span class="site-muted">Submit privately via the contact page.</span>
+                </div>
+                <div>
+                    <strong>Children & families:</strong>
+                    <span class="site-muted">All ages welcome; activity packs available.</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="site-card mt-3">
+            <div class="section-title">
+                <h2 class="h4 mb-0">Upcoming events</h2>
+                <a asp-page="/Events">View all →</a>
+            </div>
+
+            <div class="row g-3 mt-1">
+                <div class="col-md-4">
+                    <div class="site-card h-100">
+                        <p class="site-kicker">Saturday</p>
+                        <div><strong>Community coffee</strong></div>
+                        <div class="site-muted">10:00am</div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="site-card h-100">
+                        <p class="site-kicker">Wednesday</p>
+                        <div><strong>Prayer evening</strong></div>
+                        <div class="site-muted">7:30pm</div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="site-card h-100">
+                        <p class="site-kicker">Sunday</p>
+                        <div><strong>Family service</strong></div>
+                        <div class="site-muted">10:30am</div>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 </div>
