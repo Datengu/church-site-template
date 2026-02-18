@@ -4,7 +4,14 @@
     --muted: #5a5a5a;
     --card: #ffffff;
     --border: #e8e5df;
+    /* Brand */
     --accent: #1f4d6b;
+    --accent-strong: #183b52; /* hover / active */
+    --accent-soft: rgba(31, 77, 107, 0.10); /* subtle tinted backgrounds */
+    /* System */
+    --link: var(--accent);
+    --focus: rgba(31, 77, 107, 0.35);
+    --shadow: 0 10px 28px rgba(0,0,0,0.06);
 }
 
 body {
@@ -28,11 +35,20 @@ h1, h2, h3, .navbar-brand {
     font-family: 'Montserrat', sans-serif;
 }
 
+a {
+    color: var(--link);
+}
+
+a:hover {
+    color: var(--accent-strong);
+}
+
 .site-card {
     background: var(--card);
     border: 1px solid var(--border);
     border-radius: 18px;
     padding: 18px;
+    box-shadow: var(--shadow);
 }
 
 .site-kicker {
@@ -48,6 +64,19 @@ h1, h2, h3, .navbar-brand {
 .btn-primary {
     background: var(--accent) !important;
     border-color: var(--accent) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background: var(--accent-strong) !important;
+    border-color: var(--accent-strong) !important;
+}
+
+.btn-primary:focus,
+.btn-outline:focus,
+a:focus {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
 }
 
 /* --- Home layout experiments helpers --- */
@@ -241,6 +270,7 @@ h1, h2, h3, .navbar-brand {
 .btn-outline:hover {
     border-color: var(--accent);
     color: var(--accent);
+    background: var(--accent-soft);
 }
 
 /* --- Sticky footer fix (prevents absolute footer overlay) --- */
